@@ -1,0 +1,21 @@
+{
+  "name": "prlaywright_framework_extending",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test src/tests/ui-search.spec.ts",
+    "test:hybrid": "playwright test src/tests/hybrid-cart.spec.ts",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "dotenv": "^17.4.2",
+    "typescript": "^6.0.3"
+  }
+}
